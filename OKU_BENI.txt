@@ -1,0 +1,8 @@
+ARI CNC VECTOR v3.11.0 - Portable surum
+
+KURULUM YOK. Bu klasoru istediginiz yere acin.
+1) Ilk kez: build_portable.bat dosyasina cift tiklayin (internet gerekir, 5-10 dakika).
+2) Sonraki acilislar: ARI_CNC_VECTOR.bat dosyasina cift tiklayin.
+
+Surum gecmisi: app\VERSIYONLAR.md
+Kullanim kilavuzu: app\KULLANIM_KILAVUZU.md

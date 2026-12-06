@@ -1,0 +1,11 @@
+# ARI CNC VECTOR - gerekli kütüphaneler (Python 3.12 64-bit, Windows 10/11)
+PySide6>=6.6
+numpy>=1.26
+opencv-python-headless>=4.9
+scikit-image>=0.22
+scipy>=1.11
+shapely>=2.0
+ezdxf>=1.1
+potracer>=0.0.4
+Pillow>=10.0
+# NOT: 'opencv-python' (headless OLMAYAN) PySide6 ile Qt eklenti çakışması yapabilir; headless kullanın.
